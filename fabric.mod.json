@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "rizzmemod",
+  "version": "2.4.0",
+  "name": "RizzmeVisuals",
+  "description": "Darmowe wizualki: efekty zabójstw, kosmetyki i HUD.",
+  "authors": [
+    "Ty"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.rizz.memod.RizzMemod",
+      "pl.rizz.memod.feature.CombatRing"
+    ]
+  },
+  "mixins": [
+    "rizzmemod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "icon": "assets/rizzmemod/icon.png"
+}

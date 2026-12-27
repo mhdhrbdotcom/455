@@ -1,0 +1,74 @@
+{
+  "mappings": {
+    "pl/rizz/memod/mixin/BlockDisplayAccessor": {
+      "setBlockState": "method_48883(Lnet/minecraft/class_2680;)V"
+    },
+    "pl/rizz/memod/mixin/CapeMixin": {
+      "getSkin": "Lnet/minecraft/class_742;method_52814()Lnet/minecraft/class_8685;"
+    },
+    "pl/rizz/memod/mixin/CrosshairMixin": {
+      "renderCrosshair": "Lnet/minecraft/class_329;method_1736(Lnet/minecraft/class_332;Lnet/minecraft/class_9779;)V"
+    },
+    "pl/rizz/memod/mixin/DayTimeMixin": {
+      "getDayTime": "Lnet/minecraft/class_638$class_5271;method_217()J"
+    },
+    "pl/rizz/memod/mixin/DisplayAccessor": {
+      "setTransformation": "method_48849(Lnet/minecraft/class_4590;)V"
+    },
+    "pl/rizz/memod/mixin/EntityRenderDispatcherMixin": {
+      "shouldRender": "Lnet/minecraft/class_898;method_3950(Lnet/minecraft/class_1297;Lnet/minecraft/class_4604;DDD)Z"
+    },
+    "pl/rizz/memod/mixin/FogColorMixin": {
+      "computeFogColor": "Lnet/minecraft/class_758;method_62185(Lnet/minecraft/class_4184;FLnet/minecraft/class_638;IF)Lorg/joml/Vector4f;"
+    },
+    "pl/rizz/memod/mixin/HeldItemMixin": {
+      "renderItem": "Lnet/minecraft/class_759;method_3233(Lnet/minecraft/class_1309;Lnet/minecraft/class_1799;Lnet/minecraft/class_811;ZLnet/minecraft/class_4587;Lnet/minecraft/class_4597;I)V"
+    },
+    "pl/rizz/memod/mixin/HotbarMixin": {
+      "renderItemHotbar": "Lnet/minecraft/class_329;method_1759(Lnet/minecraft/class_332;Lnet/minecraft/class_9779;)V"
+    },
+    "pl/rizz/memod/mixin/ItemDisplayAccessor": {
+      "setItemStack": "method_48897(Lnet/minecraft/class_1799;)V"
+    },
+    "pl/rizz/memod/mixin/SkyColorMixin": {
+      "getSkyColor": "Lnet/minecraft/class_638;method_23777(Lnet/minecraft/class_243;F)I"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "pl/rizz/memod/mixin/BlockDisplayAccessor": {
+        "setBlockState": "method_48883(Lnet/minecraft/class_2680;)V"
+      },
+      "pl/rizz/memod/mixin/CapeMixin": {
+        "getSkin": "Lnet/minecraft/class_742;method_52814()Lnet/minecraft/class_8685;"
+      },
+      "pl/rizz/memod/mixin/CrosshairMixin": {
+        "renderCrosshair": "Lnet/minecraft/class_329;method_1736(Lnet/minecraft/class_332;Lnet/minecraft/class_9779;)V"
+      },
+      "pl/rizz/memod/mixin/DayTimeMixin": {
+        "getDayTime": "Lnet/minecraft/class_638$class_5271;method_217()J"
+      },
+      "pl/rizz/memod/mixin/DisplayAccessor": {
+        "setTransformation": "method_48849(Lnet/minecraft/class_4590;)V"
+      },
+      "pl/rizz/memod/mixin/EntityRenderDispatcherMixin": {
+        "shouldRender": "Lnet/minecraft/class_898;method_3950(Lnet/minecraft/class_1297;Lnet/minecraft/class_4604;DDD)Z"
+      },
+      "pl/rizz/memod/mixin/FogColorMixin": {
+        "computeFogColor": "Lnet/minecraft/class_758;method_62185(Lnet/minecraft/class_4184;FLnet/minecraft/class_638;IF)Lorg/joml/Vector4f;"
+      },
+      "pl/rizz/memod/mixin/HeldItemMixin": {
+        "renderItem": "Lnet/minecraft/class_759;method_3233(Lnet/minecraft/class_1309;Lnet/minecraft/class_1799;Lnet/minecraft/class_811;ZLnet/minecraft/class_4587;Lnet/minecraft/class_4597;I)V"
+      },
+      "pl/rizz/memod/mixin/HotbarMixin": {
+        "renderItemHotbar": "Lnet/minecraft/class_329;method_1759(Lnet/minecraft/class_332;Lnet/minecraft/class_9779;)V"
+      },
+      "pl/rizz/memod/mixin/ItemDisplayAccessor": {
+        "setItemStack": "method_48897(Lnet/minecraft/class_1799;)V"
+      },
+      "pl/rizz/memod/mixin/SkyColorMixin": {
+        "getSkyColor": "Lnet/minecraft/class_638;method_23777(Lnet/minecraft/class_243;F)I"
+      }
+    }
+  }
+}

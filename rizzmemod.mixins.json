@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "package": "pl.rizz.memod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityRenderDispatcherMixin",
+    "SkyColorMixin",
+    "FogColorMixin",
+    "CrosshairMixin",
+    "DayTimeMixin",
+    "HotbarMixin",
+    "CapeMixin",
+    "HeldItemMixin",
+    "DisplayAccessor",
+    "BlockDisplayAccessor",
+    "ItemDisplayAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "rizzmemod-refmap.json"
+}
